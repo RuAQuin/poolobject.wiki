@@ -22,26 +22,27 @@
 | Fuente de medición   | Documentación oficial de la herramienta, página web de descarga de la herramienta.                         |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | **Integración con repositorios** |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite la herramienta conectarse de con plataformas de control de versiones? |
+| Método de aplicación | Revisar la documentación oficial o la configuración de la herramienta para comprobar si existe soporte para estas plataformas |
+| Medición fórmula     | X = Sí / No |
+| Interpretación       | Se busca que el valor sea "Sí", la integración nativa es ideal porque permite automatizar el análisis dentro del flujo de pipelines CI/CD |
+| Tipo escala          | Nominal |
+| Tipo medida          | X = booleano |
+| Fuente de medición   | Documentación oficial de la herramienta |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | **Deuda técnica** |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Es capaz la herramienta de calcular y mostrar una estimación de la deuda técnica del codigo? |
+| Método de aplicación | Consultar las características de la herramienta y revisar un ejemplo de sus reportes para identificar las métricas |
+| Medición fórmula     | X = Sí / No |
+| Interpretación       | Se busca que el valor sea "Sí". Cuantificar la deuda técnica ayuda enormemente a los equipos a priorizar refactorizaciones y justificar tiempos de mejora |
+| Tipo escala          | Nominal |
+| Tipo medida          | X = booleano |
+| Fuente de medición   | Documentación oficial, informes generados por la herramienta |
+
 
 
 | Nombre medida 5      | 						  |
