@@ -71,15 +71,15 @@
 | Tipo medida          | X = booleano                         |
 | Fuente de medición   | Documentación oficial de la herramienta y/o evidencia en interfaz.                         |
 
-| Nombre medida 8      | 						  |
+| Nombre medida 8      | Número de indicadores gráficos con los que trabaja |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuántos tipos de indicadores/representaciones gráficas de resultados muestra o permite generar? |
+| Método de aplicación | Examinar la interfaz/herramienta para identificar gráficos y clasificar tipos diferentes |
+| Medición fórmula     | X = nº de indicadores gráficos |
+| Interpretación       | Cuánto mayor mejor |
+| Tipo escala          | Absoluta |
+| Tipo medida          | Count |
+| Fuente de medición   | Interfaz de la herramienta |
 
 | Nombre medida 9      | **Deuda técnica** |
 |----------------------|--------------------------|
@@ -91,22 +91,22 @@
 | Tipo medida          | X = booleano |
 | Fuente de medición   | Documentación oficial, informes generados por la herramienta |
 
-| Nombre medida 10     | 						  |
+| Nombre medida 10     | Gestiona revisiones manuales y falsos positivos |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite gestionar (marcar/ignorar) revisiones manuales y falsos positivos detectados? |
+| Método de aplicación | Revisar configuración, documentación, panel de issues |
+| Medición fórmula     | X = Sí / No |
+| Interpretación       | Se espera “Sí” |
+| Tipo escala          | Nominal |
+| Tipo medida          | Booleano |
+| Fuente de medición   | Documentación/interfaz |
 
-| Nombre medida 11     | 						  |
+| Nombre medida 11     | Tipo de licencia de la aplicación |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Qué tipo de licencia usa la aplicación? (open, comercial, freemium, etc.) |
+| Método de aplicación | Revisar web/documentación/acuerdo de licencia |
+| Medición fórmula     | X = tipo de licencia |
+| Interpretación       | Depende de requisitos de la empresa |
+| Tipo escala          | Nominal |
+| Tipo medida          | Categoría |
+| Fuente de medición   | Documento oficial, web |
