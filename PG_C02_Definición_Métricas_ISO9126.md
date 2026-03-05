@@ -45,10 +45,7 @@
 | Propósito            | ¿Cuántas características de calidad (Reliability, Security, Maintainability) cubre la herramienta de forma explícita mediante métricas/categorías de issues o indicadores?                         |
 | Método de aplicación | Revisar la documentación oficial y/o el dashboard de resultados de la herramienta para comprobar si reporta explícitamente métricas/indicadores o categorías de issues asociables a: Reliability, Security, Maintainability                         |
 | Medición fórmula     | X = nº de características cubiertas                         |
-| Interpretación       | X = 0: no cubre las características objetivo.
-X = 1-2: cobertura parcial
-X = 3: cobertura completa
-Cuanto mayor sea X, mejor, porque la herramienta permite evaluar más dimensiones de calidad del producto.                          |
+| Interpretación       | X = 0: no cubre las características objetivo. X = 1-2: cobertura parcial X = 3: cobertura completa. Cuanto mayor sea X, mejor, porque la herramienta permite evaluar más dimensiones de calidad del producto.                          |
 | Tipo escala          | Absoluta                         |
 | Tipo medida          | X = count                         |
 | Fuente de medición   | Documentación oficial de la herramienta y evidencias en su interfaz (pantallas/informes).                         |
