@@ -9,20 +9,7 @@
 | Tipo medida          | X = count.                         |
 | Fuente de medición   | Documentación oficial de la herramienta.                         |
 
-
-
-| Nombre medida 2      | **Despliegue de la herramienta**						  |
-|----------------------|--------------------------|
-| Propósito            | ¿Se puede utilizar la herramienta de forma local en el dispositivo, en la nube, o de ambas formas?                         |
-| Método de aplicación | Consultar la documentación o la web de la herramienta y ver si es posible su descarga.                         |
-| Medición fórmula     | X = local/nube/ambas. Solo puede tener uno de estos tres valores.                         |
-| Interpretación       | Se busca que el despliegue sea de ambas formas para una mayor flexibilidad. Sino, es preferible en la nube para que sea más fácil acceder a ella.                          |
-| Tipo escala          | Nominal.                         |
-| Tipo medida          | X = categoría.                         |
-| Fuente de medición   | Documentación oficial de la herramienta, página web de descarga de la herramienta.                         |
-
-
-| Nombre medida 3      | **Integración con repositorios** |
+| Nombre medida 2      | **Integración con repositorios** |
 |----------------------|--------------------------|
 | Propósito            | ¿Permite la herramienta conectarse de con plataformas de control de versiones? |
 | Método de aplicación | Revisar la documentación oficial o la configuración de la herramienta para comprobar si existe soporte para estas plataformas |
@@ -33,17 +20,25 @@
 | Fuente de medición   | Documentación oficial de la herramienta |
 
 
-| Nombre medida 4      | **Deuda técnica** |
+| Nombre medida 3      | **Despliegue de la herramienta**						  |
 |----------------------|--------------------------|
-| Propósito            | ¿Es capaz la herramienta de calcular y mostrar una estimación de la deuda técnica del codigo? |
-| Método de aplicación | Consultar las características de la herramienta y revisar un ejemplo de sus reportes para identificar las métricas |
-| Medición fórmula     | X = Sí / No |
-| Interpretación       | Se busca que el valor sea "Sí". Cuantificar la deuda técnica ayuda enormemente a los equipos a priorizar refactorizaciones y justificar tiempos de mejora |
-| Tipo escala          | Nominal |
-| Tipo medida          | X = booleano |
-| Fuente de medición   | Documentación oficial, informes generados por la herramienta |
+| Propósito            | ¿Se puede utilizar la herramienta de forma local en el dispositivo, en la nube, o de ambas formas?                         |
+| Método de aplicación | Consultar la documentación o la web de la herramienta y ver si es posible su descarga.                         |
+| Medición fórmula     | X = local/nube/ambas. Solo puede tener uno de estos tres valores.                         |
+| Interpretación       | Se busca que el despliegue sea de ambas formas para una mayor flexibilidad. Sino, es preferible en la nube para que sea más fácil acceder a ella.                          |
+| Tipo escala          | Nominal.                         |
+| Tipo medida          | X = categoría.                         |
+| Fuente de medición   | Documentación oficial de la herramienta, página web de descarga de la herramienta.                         |
 
-
+| Nombre medida 4      | **Número de métricas de código calculadas**						  |
+|----------------------|--------------------------|
+| Propósito            | ¿Cuántas métricas de análisis de código calcula la herramienta?                         |
+| Método de aplicación | Buscar en la documentación o en la interfaz las métricas disponibles y contarlas (Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications).
+| Medición fórmula     | X = métricas de código disponibles en la herramienta.                         |
+| Interpretación       | X ≥ 0. Cuánto mayor mejor.                         |
+| Tipo escala          | Absoluta.                         |
+| Tipo medida          | X = count.                         |
+| Fuente de medición   | Documentación oficial de la herramienta, interfaz de la herramienta                         |
 
 | Nombre medida 5      | 						  |
 |----------------------|--------------------------|
@@ -75,3 +70,13 @@
 | Tipo escala          |                          |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
+
+| Nombre medida 9      | **Deuda técnica** |
+|----------------------|--------------------------|
+| Propósito            | ¿Es capaz la herramienta de calcular y mostrar una estimación de la deuda técnica del codigo? |
+| Método de aplicación | Consultar las características de la herramienta y revisar un ejemplo de sus reportes para identificar las métricas |
+| Medición fórmula     | X = Sí / No |
+| Interpretación       | Se busca que el valor sea "Sí". Cuantificar la deuda técnica ayuda enormemente a los equipos a priorizar refactorizaciones y justificar tiempos de mejora |
+| Tipo escala          | Nominal |
+| Tipo medida          | X = booleano |
+| Fuente de medición   | Documentación oficial, informes generados por la herramienta |
