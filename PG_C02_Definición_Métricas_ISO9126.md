@@ -61,7 +61,17 @@
 | Tipo medida          | X = booleano                         |
 | Fuente de medición   | Documentación oficial de la herramienta y/o pantalla de configuración.                         |
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7      | 						  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 8      | 						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -80,3 +90,23 @@
 | Tipo escala          | Nominal |
 | Tipo medida          | X = booleano |
 | Fuente de medición   | Documentación oficial, informes generados por la herramienta |
+
+| Nombre medida 10     | 						  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 11     | 						  |
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
