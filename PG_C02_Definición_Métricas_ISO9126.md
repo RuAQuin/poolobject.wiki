@@ -51,15 +51,15 @@
 | Fuente de medición   | Documentación oficial de la herramienta y evidencias en su interfaz (pantallas/informes).                         |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | **Configuración de reglas / issues / heurísticas de calidad**						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite la herramienta configurar o personalizar el análisis de calidad (reglas, umbrales, perfiles, activación/desactivación de checks, severidades, etc.)?                         |
+| Método de aplicación | Revisar la documentación oficial y/o la configuración disponible en la herramienta para verificar si se pueden: activar/desactivar reglas, ajustar severidad/umbrales, seleccionar perfiles/reglas por lenguaje, configurar exclusiones (rutas, ficheros), ajustar criterios de detección (si aplica).                         |
+| Medición fórmula     | X = Sí / No                          |
+| Interpretación       | Se busca que el valor sea “Sí”, porque permite adaptar la herramienta al contexto del proyecto, reducir falsos positivos y alinear el análisis con estándares internos.                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | X = booleano                         |
+| Fuente de medición   | Documentación oficial de la herramienta y/o pantalla de configuración.                         |
 
 | Nombre medida 7     | 						  |
 |----------------------|--------------------------|
