@@ -61,15 +61,15 @@
 | Tipo medida          | X = booleano                         |
 | Fuente de medición   | Documentación oficial de la herramienta y/o pantalla de configuración.                         |
 
-| Nombre medida 7      | 						  |
+| Nombre medida 7      | **Exportación de resultados**						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite la herramienta exportar los resultados del análisis en formatos reutilizables (CSV/HTML/XML/JSON) para reporting, auditoría o integración con otros sistemas?                         |
+| Método de aplicación | Revisar la documentación oficial y/o la interfaz para comprobar si existe funcionalidad de exportación o descarga de reportes, indicando formatos soportados.                         |
+| Medición fórmula     | X = Sí / No                          |
+| Interpretación       | Se busca que el valor sea “Sí”, ya que la exportación de resultados permite guardar y compartir evidencias, generar informes y reutilizar los datos en auditorías o herramientas externas. Si el valor es “No”, se limita la trazabilidad y la automatización del reporting.                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | X = booleano                         |
+| Fuente de medición   | Documentación oficial de la herramienta y/o evidencia en interfaz.                         |
 
 | Nombre medida 8      | 						  |
 |----------------------|--------------------------|
