@@ -30,4 +30,11 @@ Para otros proyectos, esta herramienta no ha sido probada por el grupo de trabaj
 
 Como mayor ventaja de esta herramienta destacamos su libertad de configuración, mientras que su mayor desventaja es la falta de formatos de exportación.
 
+Principales fuente utilizadas: 
+* https://github.com/qltysh/qlty
+* https://docs.qlty.sh/what-is-qlty
+* https://docs.qlty.sh/cloud/maintainability/metrics#lines-of-code
+* https://docs.qlty.sh/cloud/security/implementing
+* Uso de la herramienta
+
 ## Conclusión de general 
