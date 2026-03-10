@@ -17,7 +17,16 @@ CodeScene destaca como una herramienta orientada principalmente a la mantenibili
 
 ## Conclusiones Codacy
 
+Despues de hacer la evaluación, podemos afirmar que Codacy es una herramienta comoda y moderna para analisar la calidad del código. Especialmente está bien por su grande soporte de lenguajes de programación que incluye más de cuarenta, lo que permite el análisis de proyectos en los lenguajes más usados ahora mismo, como Java, Python, JavaScript, PHP y otros.
+En el ambiente de la funcionalidad, Codacy permite conectar directamente con varias sistemas de control de versiones y plataformas de desarrollo que tienen colaboración como GitHub, GitLab, Bitbucket y Azure DevOps, y permite así la integrar el análisis de código con los flujos de trabajo CI/CD tradicionales, y también los que se ejecutan en la nube como mismos en instalaciones on-premise.
+En las métricas que ofrece, Codacy cubre las más importantes para el mantenimiento, sobre todo issues, duplicaciones y cobertura (cuando se integra con herramientas concretas de test), aunque la cobertura de métricas de seguridad o reliabilty es parcial y no es su principal objetivo, lo que si tiene diferencia en herramientas de análisis como SonarQube que contiene un conjunto de características de calidad. Codacy tiene muchas funcionalidades para visualizar, personalizar y exportar informes de calidad sin dificultad, así como gestionar issues, falsos positivos o ignorar determinadas reglas con flexibilidad, que tiene resultados muy buenas para tenerlo comodo a estándares internos o a la realidad de cada proyecto. Igualmente, Codacy determina y muestra la deuda técnica, mostrando información de una forma comprensible en dashboards gráficos como el “4 Factors Dashboard”.
 
+Las reglas de análisis que importan personalmente son realmente extensos y bastante fácil de hacer a través de la propia interfaz que reduce ruidos en los reportes automáticos y ajusta el nivel de exigencia en el análisis según lo necesario de cada equipo de desarrollo. El modelo de licencia de Codacy es comercial basado en suscripción, garantiza soporte y actualizaciones continuas y también puede ser un inconveniente respecto a otras soluciones freemium o soluciones open core si buscas opción totalmente gratuita para un entorno empresarial.
+En cuanto al análisis, la documentación y los recursos que Codacy tiene permiten mantener la curva de aprendizaje y la configuración correcta de la herramienta. Al final, Codacy es una opción equilibrada y flexible para empresas y equipos que quieren automatizar revisiones de código, tener menos de la deuda técnica y mantener la calidad alta del software sin muchos problemas de cabeza, aunque podrían tener un reporte de características más fuerte  y también la seguridad para competir con otras grandes soluciones del sector.
+
+[codacy.com](https://www.codacy.com/)
+
+[documentación oficial de Codacy](https://docs.codacy.com/)
 
 ## Conclusiones Qlty(antiguo Code Climate)
 Ventajas:
