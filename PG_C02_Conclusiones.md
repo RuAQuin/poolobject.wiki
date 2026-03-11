@@ -57,3 +57,13 @@ Principales fuente utilizadas:
 * Uso de la herramienta
 
 ## Conclusión de general 
+
+Después de que cada compañero del equipo analizará una de las herramientas hemos llegado a la conclusión de que, ninguna herramienta y mejor que otra, cada herramienta puede ser utilizada dependiendo de las necesidades de nuestro proyecto.
+Podemos decir que SonarQube es considerado el estándar de la industria, es la solución más completa en fiabilidad, seguridad y mantenibilidad con un volumen de métricas altísimo si se compara con el resto. Es una herramienta pensada para grandes proyectos implementando Quality Gates que aseguran que no pase código a producción si no se cumplen con los estándares mínimos.
+
+Para el caso de CodeScene y Codecy en vez de enfocarse en encontrar errores tienen un planteamiento de herramienta diferente en el que se centra más en buscar cómo mejorar el código, permitiendo a los equipos atacar la deuda técnica que a la larga frenará el desarrollo del proyecto.
+
+En el caso de Code Climate tiene un planteamiento parecido a CodeScene y Codecy pero siendo una opción más personalizable y accesible, lo cual puede llegar a ser muy útil para algunos desarrollos que requieran mucha personalización.
+Al final para podemos ver que dependiendo de qué tipo de proyecto y que requerimientos necesitamos deberemos seleccionar una herramienta u otra, todas nos sirven para evaluar la calidad del código, pero dependiendo de cuánto de grande sea el proyecto y que personalizaciones e integraciones necesitemos elegiremos es software que mejor nos convenga.
+
+A grandes rasgos viendo la evaluación de herramientas podemos determinar que todas soportan los lenguajes de programación más importantes, tienen integración con los repositorios más utilizados, etc, las mayores diferencias las podemos ver tanto en el número de métricas que analizan y el número de características que cubren siendo SonarQube el que más soporta de todas las herramientas a cambio es una aplicación más engorrosa de usar y difícil de utilizar.
