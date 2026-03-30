@@ -4,7 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Sandra Romero Núñez   | TaskUnifier - Aplicación de gestión de tareas basada en GTD, pensada para organizar tareas, notas y calendario.                                        |              |
+| Sandra Romero Núñez   |                                        |              |
 | Alumno1/Grupo1   | Componente 12                                        |              |
 | Alumno1/Grupo1   | Componente 13                                        |              |
 | Alumno1/Grupo1   | Componente 14                                        |              |
