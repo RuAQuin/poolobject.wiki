@@ -4,8 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Sandra Romero Núñez   |  TaskManager - Proyecto software desarrollado en Java orientado a la gestión de tareas, diseñado para permitir la organización, administración y seguimiento básico de tareas de forma sencilla.
-                                      |              |
+| Sandra Romero Núñez   |  TaskManager - Proyecto software desarrollado en Java orientado a la gestión de tareas, diseñado para permitir la organización, administración y seguimiento básico de tareas de forma sencilla.  |              |
 | Alumno1/Grupo1   | Componente 12                                        |              |
 | Alumno1/Grupo1   | Componente 13                                        |              |
 | Alumno1/Grupo1   | Componente 14                                        |              |
