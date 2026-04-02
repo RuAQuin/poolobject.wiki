@@ -6,7 +6,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 |------------------|------------------------------------------------------|--------------|
 | Sandra Romero Núñez   |  TaskManager - Proyecto software desarrollado en Java orientado a la gestión de tareas, diseñado para permitir la organización, administración y seguimiento básico de tareas de forma sencilla.  |              |
 | Rubén Alonso Quintana   | <a href="https://github.com/freeplane/freeplane.git">Freeplane</a> - Herramienta de mapas mentales, gestión del conocimiento y gestión de proyectos. Desarrolla, organiza y comunica las ideas y conocimientos de una forma efectiva.                                    |              |
-| Alumno1/Grupo1   | Componente 13                                        |              |
+| Rodrigo Pascual Arnaiz   | Projectlibre - Proyecto de softwar diseñado para permitir la planificación, administración de recursos y seguimiento detallado de tareas mediante herramientas como diagramas de Gantt | 483901 |
 | Alumno1/Grupo1   | Componente 14                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
