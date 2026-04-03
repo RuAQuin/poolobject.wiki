@@ -17,7 +17,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | TaskManager      | 1 - 5   | 0 - 1   | 0 - 0   | 1 - 5   | 0 - 0   | 2 - 7   | 0 - 1   | 7 - 23   |
 | Freeplane        | 2 - 11  | 0 - 1   | 0 - 0   | 1 - 7   | 0 - 0   | 3 - 14  | 1 - 2   | 11 - 54  |
 | Projectlibre     | 2 - 17  | 0 - 2   | 0 - 0   | 1 - 5   |         | 3 - 16  | 1 - 2   | 11 - 86  |
-|                  |         |         |         |         |         |         |         |          |
+| GanttProject     | 2 - 13  | 0 - 2   | 0 - 0   | 2 - 6   | 0 - 0   | 3 - 13  | 1 - 2   | 12-71    |
 
         
 
@@ -28,7 +28,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | TaskManager      | 1 - 4     | 1 - 3     | 1 - 3     | 1 - 3      | 0 - 0     | 0 - 0     | 0 - 0      | 0 - 0      | 1 -10      | 7 -23      |
 | Freeplane        | 1 - 14    | 1 - 9     | 1 - 6     | 1 - 4      | 0 - 0     | 0 - 0     | 0 - 0      | 0 - 0      | 3 - 25     | 11 - 54    |
 | Projectlibre     | 2 - 15    |           |           |            | 0 - 0     |           |            |            | 3 -31      | 11 - 86    |
-|                  |           |           |           |            |           |           |            |            |            |            |
+| GanttProject     | 2 - 12    | 1 - 7     | 1 - 5     | 1 - 3      | 0 - 0     | 0 - 0     | 0 - 0      | 0 - 0      | 2 - 22     | 12 - 71    |
 
 
 ### Métricas de métodos
@@ -38,7 +38,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | TaskManager      | 1 - 1    | 3 - 6    |
 | Freeplane        | 1 - 2    | 3 - 9    |
 | Projectlibre     | 1 - 1    | 4 - 4    |
-|                  |          |          |
+| GanttProject     | 1 - 2    | 3 - 14   |
 
 
 ### Métricas de componente
@@ -48,6 +48,6 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | TaskManager      | 1611 - 1611 |
 | Freeplane        |          |
 | Projectlibre     |          | 
-|                  |          |
+| GanttProject     | 82000 - 87000 |
 
 
