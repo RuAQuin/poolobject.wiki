@@ -4,9 +4,9 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre           |    NA    |   NCL    |   NM    |   TLLOC   |
 |------------------|----------|----------|---------|-----------|
+|                  |          |          |         |           |
+| Freeplane        | 0 - 0    | 2 - 19   | 6 - 127 | 206 - 2457|
 | Projectlibre     | 0 - 0    | 1 - 11,5 | 5,5 - 106,5  | 139 - 1503    |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
 |                  |          |          |         |           |
 
 ### Métricas de clases
@@ -14,9 +14,9 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre           |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
+|                  |         |         |         |         |         |         |          |
+| Freeplane        | 2 - 11  | 3 - 14  | 1 - 7   | 1 - 2   | 0 - 1   | 0 - 0   | 11 - 54  |
 | Projectlibre     | 2 - 17  | 3 - 16  | 1 - 5   | 1 - 2   | 0 - 1   | 0 - 0   | 11 - 86  |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 
         
@@ -25,20 +25,19 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre           |    NA     |    NM     |    NOS    |    TLLOC   |
 |------------------|-----------|-----------|-----------|------------|
+|                  |           |           |           |            |
+| Freeplane        | 0 - 0     | 1 - 14    | 3 - 25    | 11 - 54    |
 | Projectlibre     | 0 - 0     | 2 - 15    | 3 -31     | 11 - 86    |
 |                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-
 
 
 ### Métricas de métodos
 
 | Nombre           |   McCC   | TLLOC    |
 |------------------|----------|----------|
+|                  |          |          |
+| Freeplane        | 1 - 2    | 3 - 9    |
 | Projectlibre     | 1 - 1    | 4 - 4    |
-|                  |          |          |
-|                  |          |          |
 |                  |          |          |
 
 
