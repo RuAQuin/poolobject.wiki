@@ -46,7 +46,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre           |   TLOC   |
 |------------------|----------|
 | TaskManager      | 1611 - 1611 |
-| Freeplane        |          |
+| Freeplane        | 209554 - 209554 |
 | Projectlibre     |          | 
 | GanttProject     | 82000 - 87000 |
 
