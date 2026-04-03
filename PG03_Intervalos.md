@@ -7,7 +7,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | TaskManager      | 0 - 0    | 1 - 3    | 3 - 13  | 12 - 125  |
 | Freeplane        | 0 - 0    | 2 - 19   | 6 - 127 | 206 - 2457|
 | Projectlibre     | 0 - 0    | 1 - 11,5 | 5,5 - 106,5  | 139 - 1503    |
-|                  |          |          |         |           |
+| GanttProject     | 0 - 0    | 2 - 20   | 7 - 95  | 150-1520  |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
