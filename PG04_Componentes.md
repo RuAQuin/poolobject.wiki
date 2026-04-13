@@ -2,7 +2,7 @@ Se ha seleccionado el componente <a href=https://github.com/perwendel/spark>Spar
 
 La versión a analizar es la última, 2.9.4; el lenguaje utilizado es Java 8; y cuenta con licencia apache 2.0.
 
-Sus métricas son (tomadas con SourceMeter):
+Sus métricas (tomadas con SourceMeter) son :
 * TLLOC: 11.306
 * TLOC: 21.437
 * TNPKG: 33
