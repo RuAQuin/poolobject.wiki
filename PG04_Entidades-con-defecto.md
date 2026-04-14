@@ -45,12 +45,10 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Duplicación de código	| Clase | src.main.java.spark.http.matching.AfterAfterFilters | L36-L68 | 33 líneas duplicadas / 164 tokens | PMD y CPD |
+| Duplicación de código	| Clase | src.main.java.spark.http.matching.AfterFilters | L36-L68 | 33 líneas duplicadas / 164 tokens | PMD y CPD |
+| Duplicación de código	| Clase | src.main.java.spark.utils.urldecoding.UrlDecode | L41-L56 / L107-L122 | 16 líneas duplicadas / 128 tokens	 | PMD y CPD |
+| Duplicación de código	| Clase | src.main.java.spark.utils.urldecoding.Utf8Appendable | L52-L53 | 2 líneas duplicadas / 128 tokens	 | PMD y CPD |
 
 
 
@@ -58,24 +56,22 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Falta de caso por defecto en switch | Método | src.main.java.spark.resource.UriPath#canonical	| L42-L53 | regla SwitchStmtsShouldHaveDefault | PMD |
+| if vacío | Método | src.main.java.spark.utils.StringUtils#cleanPath | L245-L247 | regla EmptyIfStmt | PMD |
+| Fallo implícito en switch	| Método | src.main.java.spark.utils.urldecoding.Utf8Appendable#appendByte | L132-L153 | regla ImplicitSwitchFallThrough | PMD |
+| Guardar cláusula de log sin condición	| Método | src.main.java.spark.route.Routes#add	| L191 | regla GuardLogStatement | Revisión manual + PMD |
+| Guardar cláusula de log sin condición	| Método | src.main.java.spark.CustomErrorPages#getFor | L66 | regla GuardLogStatement | Revisión manual + PMD |
 
 
 **Defectos entre clases - Datos**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Uso de tipo de implementación en lugar de interfaz | Clase | src.main.java.spark.CustomErrorPages | L104-L105 | regla LooseCoupling, prioridad 3 | PMD |
+| Uso de tipo de implementación en lugar de interfaz | Clase | src.main.java.spark.route.HttpMethod	| L27 | regla LooseCoupling, prioridad 3 | PMD |
+| Uso de tipo de implementación en lugar de interfaz | Clase | src.main.java.spark.utils.urldecoding.TypeUtil | L35 | regla LooseCoupling, prioridad 3 | PMD |
+| Uso de tipo de implementación en lugar de interfaz | Clase | src.main.java.spark.utils.urldecoding.TypeUtil | L83 | regla LooseCoupling, prioridad 3 | PMD |
+| Uso de tipo de implementación en lugar de interfaz | Clase | src.main.java.spark.utils.urldecoding.TypeUtil | L110 | regla LooseCoupling, prioridad 3 | PMD |
 
 
 **Defectos entre clases – Herencia**
