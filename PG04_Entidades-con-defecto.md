@@ -114,12 +114,10 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Uso innecesario de clase de biblioteca de utilidad | Clase | src.main.java.spark.utils.TypeUtil | L10-L15 | Reglas: UnusedImports, NoClassOrMethodShouldBeUnused | PMD y Revisión manual |
+| Dependencia explícita de clase de terceros | Clase | src.main.java.spark.http.matching.MatcherFilter | L17-L21 | Reglas: CouplingBetweenObjects > 10 | SourceMeter y PMD |
+| Importación redundante de clases del JDK | Clase | src.main.java.spark.route.HttpMethod | L6-L10 | Regla: UnusedImports | PMD |
+| Duplicidad de importaciones internas | Clase | src.main.java.spark.CustomErrorPages | L1-L10 | - | Revisión manual |
 
 
 
