@@ -125,9 +125,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Método sin ser utilizado | Método | src.main.java.spark.utils.TypeUtil#isEmpty | L55-L60 | Regla: UnusedPrivateMethod | PMD y revisión manual |
+| Método muy complejo | Método | src.main.java.spark.route.Routes#parseRoute | L100-L150 | Ciclomática > 10 (12) | SourceMeter y PMD: CyclomaticComplexity |
+| Falta de documentación de método | Método | src.main.java.spark.CustomErrorPages#notFound | L80-L90 | - | PMD: CommentRequired |
+| Demasiados parámetros | Método | src.main.java.spark.http.matching.MatcherFilter#internalMatch | L50-L70 | N° parámetros > 4 (5) | PMD: ExcessiveParameterList |
+| Método devuelve tipo concreto en vez de interfaz | Método | src.main.java.spark.utils.urldecoding.TypeUtil#toList | L200-L215 | Regla: LawOfDemeter | PMD |
+| Invocación de método obsoleto | Método | src.main.java.spark.utils.StringUtils#cleanPath | L240-L250 | Uso de método @Deprecated | PMD: AvoidUsingDeprecatedMethod |
