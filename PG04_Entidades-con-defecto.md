@@ -81,7 +81,7 @@ C6: Otras consultas aplicadas para la detección.
 | Clase perezosa (Lazy Class)   | Clase   | spark.Access | Toda la clase  | LOC=11, NOA=0, NM=2, WMC=2 (rango bajo del proyecto)         | SourceMeter + revisión manual                        |
 | Clase perezosa (Lazy Class)   | Clase   | spark.globalstate.ServletFlag | Toda la clase  | LOC=19, NOA=0, NM=2, WMC=2 (rango bajo del proyecto)         | SourceMeter + revisión manual                        |
 | Clase perezosa (Lazy Class)   | Clase   | spark.route.ServletRoutes | Toda la clase | LOC=15, NOA=0, NM=2, WMC=3 (rango bajo del proyecto)         | SourceMeter + revisión manual                        |
-|            |           |             |          |                         |                    |
+| Legado rechazado (Refused Bequest)           | Clase          | spark.TemplateViewRouteImpl            | Toda la clase, especialmente constructor y métodos render(Object) y render(ModelAndView)         |  DIT > 1 + revisión manual                       | SourceMeter + Eclipse + revisión manual                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
