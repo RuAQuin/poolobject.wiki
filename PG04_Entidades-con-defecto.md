@@ -78,9 +78,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Clase perezosa (Lazy Class)   | Clase   | spark.Access | Toda la clase  | LOC=11, NOA=0, NM=2, WMC=2 (rango bajo del proyecto)         | SourceMeter + revisión manual                        |
+| Clase perezosa (Lazy Class)   | Clase   | spark.globalstate.ServletFlag | Toda la clase  | LOC=19, NOA=0, NM=2, WMC=2 (rango bajo del proyecto)         | SourceMeter + revisión manual                        |
+| Clase perezosa (Lazy Class)   | Clase   | spark.route.ServletRoutes | Toda la clase | LOC=15, NOA=0, NM=2, WMC=3 (rango bajo del proyecto)         | SourceMeter + revisión manual                        |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
