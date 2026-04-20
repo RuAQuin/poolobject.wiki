@@ -101,8 +101,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Cambio divergente (Divergent Change) | Clase | spark.Service | Toda la clase  | LOC=729, NM=115 + clase con responsabilidades de configuración, rutas, servidor, websockets y ficheros estáticos   | SourceMeter + revisión manual |
+| Cambio divergente (Divergent Change) | Clase | spark.Request | Toda la clase  | LOC=537, RFC=59 + mezcla de responsabilidades sobre rutas, body, headers, cookies y sesión   | SourceMeter + revisión manual |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
