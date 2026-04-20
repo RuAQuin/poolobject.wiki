@@ -93,10 +93,8 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Intermediario (Middle Man) | Clase | spark.http.matching.RequestWrapper | Toda la clase | NM=46, WMC=46, NOA=1 + delegación mayoritaria a objeto delegate | SourceMeter + revisión manual |
 | Intermediario (Middle Man) | Clase  | spark.http.matching.ResponseWrapper | Toda la clase| NM=36, WMC=36, NOA=1 + delegación mayoritaria a objeto delegate | SourceMeter + revisión manual     |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Envidia de características (Feature Envy)| Método | spark.servlet.SparkFilter(getApplications(FilterConfig)) | Todo el método  |  CBO=8 (clase SparkFilter) + uso intensivo de objeto externo FilterConfig + revisión manual   | SourceMeter + revisión manual  |
+
 
 
 **Defectos entre clases- Adecuación al cambio**
