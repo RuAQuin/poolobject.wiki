@@ -103,10 +103,9 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Cambio divergente (Divergent Change) | Clase | spark.Service | Toda la clase  | LOC=729, NM=115 + clase con responsabilidades de configuración, rutas, servidor, websockets y ficheros estáticos   | SourceMeter + revisión manual |
 | Cambio divergente (Divergent Change) | Clase | spark.Request | Toda la clase  | LOC=537, RFC=59 + mezcla de responsabilidades sobre rutas, body, headers, cookies y sesión   | SourceMeter + revisión manual |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Cirugía de escopeta (Shotgun Surgery) | Clase | spark.Service | Métodos webSocket(String, Class<?>), webSocket(String, Object), addWebSocketHandler(...), webSocketIdleTimeoutMillis(...) | Un cambio en la funcionalidad de registro o configuración de WebSocket implicaría modificar varias clases relacionadas  | Revisión manual |
+| Cirugía de escopeta (Shotgun Surgery) | Clase | spark.embeddedserver.jetty.websocket.WebSocketHandlerClassWrapper | Toda la clase | Cambio en la instanciación o validación de handlers WebSocket afectaría a varias clases del subsistema WebSocket    | Revisión manual |
+| Cirugía de escopeta (Shotgun Surgery) | Clase | spark.embeddedserver.jetty.websocket.WebSocketHandlerInstanceWrap | Toda la clase | Cambio en la gestión de handlers WebSocket por instancia afectaría a varias clases relacionadas del subsistema    | Revisión manual  |
 
 
 **Defectos entre clases- Biblioteca de clases**
